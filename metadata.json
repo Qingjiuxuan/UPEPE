@@ -1,0 +1,6 @@
+{
+  "name": "UPEPE Token Portal",
+  "description": "The official landing page for UPEPE - a fully decentralized BSC ecosystem token with stable deflation, liquidity pool dividend system, and long-term sustainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
